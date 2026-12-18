@@ -26,7 +26,7 @@ data/
 
 Once the row information was added, it was saved as `clean_big_jeopardy.csv`. Deriving the column information was done in `DailyDoubles.ipynb`.
 
-The processed dataset (`clean_big_jeopardy.csv`) is not included in this repository because they exceed GitHub's file size limits.
+The raw dataset (`combined_season1-41.tsv`) and the processed dataset (`clean_big_jeopardy.csv`) are not included in this repository because they exceed GitHub's file size limits.
 
 Run
 
