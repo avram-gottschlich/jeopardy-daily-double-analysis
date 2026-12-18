@@ -1,15 +1,16 @@
 # Data
 
-This project uses data from the J! Archive, a fan-maintained archive of *Jeopardy!* clues. Jwolle1 compiled a data set through Season 41 that was used in this project.
+This project uses data from the J! Archive, a fan-maintained archive of *Jeopardy!* clues. Jwolle1 compiled a data set through Season 41 that was used in this project and posted it to GitHub.
 
 ## Directory structure
 
 ```
 data/
+├── README.md
 ├── raw/
+    ├── combined_season1-41.tsv
 └── processed/
-    └── clean_big_jeopardy.csv
-    └── daily_doubles.csv
+    ├── clean_big_jeopardy.csv
 ```
 
 ## Processed data
@@ -21,19 +22,17 @@ data/
 - standardizing question and answer text
 - calculating question and answer lengths
 - identifying Daily Doubles
-- reconstructing board row and column positions when possible
+- reconstructing board row positions when possible
 
-Once the row and column information was added, it was saved as daily_doubles.csv.
+Once the row information was added, it was saved as `clean_big_jeopardy.csv`. Deriving the column information was done in `DailyDoubles.ipynb`.
 
-The processed datasets (`clean_big_jeopardy.csv` and
-`daily_doubles.csv`) are not included in this repository because they
-exceed GitHub's file size limits.
+The processed dataset (`clean_big_jeopardy.csv`) is not included in this repository because they exceed GitHub's file size limits.
 
 Run
 
 python src/build_clean_dataset.py
 
-to generate them after obtaining the raw dataset from Jwolle1's GitHub. 
+to generate it after obtaining the raw dataset from Jwolle1's GitHub. 
 
 ## Source
 

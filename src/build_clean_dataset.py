@@ -109,7 +109,7 @@ def clean_answer_slot(df):
 
 
 def clean_dataset():
-    df = pd.read_csv("../data/jeopardy_dataset_seasons_1-41/combined_season1-41.tsv", sep='\t')
+    df = pd.read_csv("../data/raw/combined_season1-41.tsv", sep='\t')
     df = clean_dates(df)
     df = clean_question(df)
     df = clean_text(df)
